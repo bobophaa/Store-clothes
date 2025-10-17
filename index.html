@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clothing pj-rupp</title>
+    <link rel="stylesheet" href="" ico>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      /* Optional: spacing around slider */
+      .mySwiper {
+        padding: 10px 0 40px;
+      }
+      /* Make cards pop a bit */
+      .card {
+        border: 0;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      }
+      /* Dark arrows */
+      .swiper-button-next,
+      .swiper-button-prev {
+        color: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand logo" href="#">
+          <img src="assets/img/image copy 2.png" alt="" /><span class="pink"
+            >Starie</span
+          ></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse fw-bold" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#"
+                ><i class="bi bi-house-door-fill me-2"></i>HOME</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="bi bi-info-circle me-2"></i>ABOUT US</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="bi bi-telephone me-1"></i> CONTACT</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="bi bi-bag me-1"></i> SHOP</a
+              >
+            </li>
+          </ul>
+          <div class="input-group rounded-4 me-2" style="max-width: 250px">
+            <span class="input-group-text border-0 bg-white">
+              <i class="bi bi-search"></i>
+            </span>
+            <input
+              type="search"
+              placeholder="Search..."
+              class="form-control border-0"
+            />
+          </div>
+<button 
+  class="shop rounded-3 border-0 p-2" 
+  type="button" 
+  data-bs-toggle="modal" 
+  data-bs-target="#searchModal">
+  Search
+</button>
+
+          <!-- 
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn shop" type="submit">Search</button>
+       -->
+        </div>
+      </div>
+    </nav>
+<div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Search Products</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form action="/search" method="GET">
+          <div class="input-group">
+            <input type="text" class="form-control" name="q" placeholder="Search..." autofocus>
+            <button type="submit" class="btn btn-primary">Search</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <section class="text-center">
+      <div class="banner">
+        <video autoplay muted loop playsinline class="bg-video">
+          <source
+            src="assets/video/aeed5c3c669993cbab762f0c3e969a9d.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+
+        <div class="banner-content">
+          <h1 class="fw-bold" data-aos="fade-up" data-aos-duration="3000">
+            FASHION COLLECTION
+          </h1>
+          <p data-aos="fade-down" data-aos-duration="3000">
+            Trendy outfits for every occasion. Feel confident and fashionable!
+          </p>
+             <button
+        type="button"
+        class="shop btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#shopModal"
+        data-aos="zoom-in"
+        data-aos-duration="3000"
+      >
+        SHOP NOW
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Modal Structure (outside of banner-content!) -->
+<div class="modal fade" id="shopModal" tabindex="-1" aria-labelledby="shopModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="shopModalLabel">Welcome to Our Shop</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Check out our latest collection of trendy outfits!</p>
+        <div class="text-center">
+          <img src="https://i.pinimg.com/1200x/76/77/de/7677dea9a77960dc2e5114ba341006c4.jpg" alt="Product" class="img-fluid mb-2" />
+          <p>Product Name</p>
+          <button class="btn btn-success">Add to Cart</button>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="/shop" class="btn btn-primary">Go to Shop Page</a>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </section>
+    <section style="background-color: var(--btn)">
+      <div class="container my-5">
+        <h1
+          class="text-center mb-5 pt-4 text-light"
+          data-aos="zoom-out-up"
+          data-aos-duration="3000"
+        >
+          Popular Clothing Products
+        </h1>
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/6a/d9/a4/6ad9a4460a71c91796f05c31caf67e0c.jpg"
+                  class="card-img-top"
+                  alt="Elegant Dress"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Elegant Dress</h5>
+                  <p class="card-text green fw-semibold">$39.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/89/6f/dc/896fdcd3ff9f3397fb7d57af36ad7697.jpg"
+                  class="card-img-top"
+                  alt="Casual Shirt"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Casual Shirt</h5>
+                  <p class="card-text green fw-semibold">$24.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/99/e4/6c/99e46c32fddc4b4dfacaa1cc6d9feb54.jpg"
+                  class="card-img-top"
+                  alt="Classic Jeans"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Classic Jeans</h5>
+                  <p class="card-text green fw-semibold">$34.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/1200x/7c/18/b6/7c18b6e2277bf7338fd1e35d5190ba8f.jpg"
+                  class="card-img-top"
+                  alt="Casual Shirt"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Casual Shirt</h5>
+                  <p class="card-text green fw-semibold">$24.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/9b/f5/01/9bf501b89e402dea401c21ec5f0bdd51.jpg"
+                  class="card-img-top"
+                  alt="Summer Skirt"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Summer Skirt</h5>
+                  <p class="card-text green fw-semibold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="swiper-slide">
+              <div
+                class="card h-100 rounded-3 overflow-hidden"
+                data-aos="fade-down"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/f0/d8/29/f0d829c1af4f6df956c7126f942f80a5.jpg"
+                  class="card-img-top"
+                  alt="Leather Jacket"
+                />
+                <div class="card-body text-center">
+                  <h5 class="card-title fw-bold pink">Leather Jacket</h5>
+                  <p class="card-text green fw-semibold">$79.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Add more slides as needed ... -->
+          </div>
+
+          <!-- Put nav INSIDE the .swiper (no extra container) -->
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+          <!-- (optional) <div class="swiper-pagination"></div> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="new-collection container">
+      <div class="section-title">
+        <h2 data-aos="fade-up-right" data-aos-duration="1100" class="fw-bolder">
+          NEW COLLECTION
+        </h2>
+        <p data-aos="fade-up-left" data-aos-duration="1200">
+          Fresh styles, just arrived for you.
+        </p>
+      </div>
+      <div class="collection-grid">
+        <!-- Card 1 -->
+        <div
+          class="collection-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="900"
+        >
+          <video autoplay muted loop playsinline class="card-video">
+            <source
+              src="assets/video/5a60e260ee3afd752a304aac91843128.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div class="card-info">
+            <h3 class="">Summer Dress</h3>
+            <p>$49.99</p>
+            <button>Oder now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div
+          class="collection-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="1000"
+        >
+          <video autoplay muted loop playsinline class="card-video">
+            <source
+              src="assets/video/75e254ae17996533dc7cea51c399ad70.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div class="card-info">
+            <h3 class="">Casual Jacket</h3>
+            <p>$59.99</p>
+            <button>Oder now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div
+          class="collection-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="1100"
+        >
+          <video autoplay muted loop playsinline class="card-video">
+            <source
+              src="assets/video/2730e828abab84527a45d822e80f8f6c.mp4"
+              type="video/mp4"
+            />
+          </video>
+          <div class="card-info">
+            <h3 class="">Trendy Sneakers</h3>
+            <p>$79.99</p>
+            <button>Oder now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container py-5 mypill">
+      <!-- Nav Pills -->
+      <ul
+        class="nav nav-pills justify-content-center mb-4"
+        id="pills-tab"
+        role="tablist"
+      >
+        <li class="nav-item color" role="presentation">
+          <button
+            class="nav-link active"
+            id="pills-men-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-men"
+            type="button"
+          >
+            MEN
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-women-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-women"
+            type="button"
+          >
+            WOMEN
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-kids-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-kids"
+            type="button"
+          >
+            KIDS
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="pills-shoes-tab"
+            data-bs-toggle="pill"
+            data-bs-target="#pills-shoes"
+            type="button"
+          >
+            SHOES
+          </button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="pills-tabContent">
+        <!-- Men -->
+        <div class="tab-pane fade show active" id="pills-men">
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-right"
+                data-aos-duration="900"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/78/e3/65/78e3657fc69189f965e3aec19785fb98.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-right"
+                data-aos-duration="1400"
+              >
+                <img
+                  src="https://i.pinimg.com/1200x/77/33/79/773379858d28da59d36813fca43cc980.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-left"
+                data-aos-duration="1900"
+              >
+                <img
+                  src="https://i.pinimg.com/1200x/01/0b/ab/010babb9940a3559cba30bd5b5129e91.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-3"
+              data-aos="zoom-in-left"
+              data-aos-duration="2100"
+            >
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/4b/be/73/4bbe73e74543070c286e1cef94d3e040.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-right"
+                data-aos-duration="2600"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/d4/b0/40/d4b0401850d510ca742d6f81f8648c2a.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-right"
+                data-aos-duration="2700"
+              >
+                <img
+                  src="https://i.pinimg.com/736x/57/41/3b/57413baa082fc1032c02e4817c8d9d21.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-left"
+                data-aos-duration="2800"
+              >
+                <img
+                  src="https://i.pinimg.com/1200x/37/e7/09/37e7095b6a94f1043e3c09dae5760e74.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div
+                class="card"
+                data-aos="zoom-in-left"
+                data-aos-duration="2800"
+              >
+                <img
+                  src="https://i.pinimg.com/1200x/f3/c2/9b/f3c29b707ac56f05ff5b1525b96f3c31.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Men Shirt</h5>
+                  <p class="green fw-bold">$29.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Women -->
+        <div class="tab-pane fade" id="pills-women">
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/70/ad/b7/70adb7aa7c2f3aa8f58a6209b9eb6473.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/a9/9b/3a/a99b3a1c8043595acb452f23f2982e63.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/c0/18/71/c01871e6da2cacfeafe01662046fddda.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/32/af/5c/32af5ce784f4446c8bd8ec7237111ac5.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/86/18/fd/8618fd4d509924f6e5eac0cd7b2706e7.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/e5/ab/78/e5ab78a9fbaafd8b5c996ac9b2d88bb4.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/ba/01/9b/ba019b328e7048a3a44d4fb22c1788d3.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/89/d3/f8/89d3f8f0f79866d7cd1af318a1393c3e.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Elegant Dress</h5>
+                  <p class="green fw-bold">$49.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kids -->
+        <div class="tab-pane fade" id="pills-kids">
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/b6/04/5e/b6045eb92ade41ae3703743dd10128c0.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/b6/04/5e/b6045eb92ade41ae3703743dd10128c0.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/39/b5/ee/39b5ee72b337081201a8ad5157a4af91.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/49/c7/f8/49c7f8da76c152fdd8c7f61b402fe128.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/e9/ec/3c/e9ec3c03be7dab1dfb20a148d2006817.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/80/8a/12/808a12596a4386ab267ad563ad2c7282.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/93/49/aa/9349aa002f3e264824b6df7780699acb.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/51/72/34/517234f5335191a7355f7aa108ce52bf.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Kids T-shirt</h5>
+                  <p class="green fw-bold">$19.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shoes -->
+        <div class="tab-pane fade" id="pills-shoes">
+          <div class="row g-4">
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/c2/c8/5a/c2c85a64041dc96694e22fc45e6318c0.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/c9/fb/59/c9fb59ffd682e1213d5b2ef0619b9b55.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/10/0c/1a/100c1a43e377c9ea4f9e7f72e118fc73.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/6c/98/50/6c9850331268babe21513657d6eea729.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/b5/e7/0c/b5e70cb3e674bf589b210f0d6cd1a72d.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/79/92/58/7992589c55d7cdb328cfc9f96361913e.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/736x/7e/bb/c4/7ebbc4f06296e73a5ee7b343a2d6f09c.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card">
+                <img
+                  src="https://i.pinimg.com/1200x/6f/f8/61/6ff861c7b362bfc66c06fb702f07a067.jpg"
+                  class="card-img-top"
+                />
+                <div class="card-body text-center">
+                  <h5>Sneakers</h5>
+                  <p class="green fw-bold">$59.99</p>
+                  <a href="#" class="btn btn-outline-primary fw-semibold">
+                    Buy Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section style="background-color: var(--btn)" class="container-fluid">
+      <div class="promo-section container">
+        <!-- <h1 class="section-title main fw-bolder mb-3">SPEND $122+ AND ENJOY DISCOUNTS ON SELECTED CLOTHING!</h1> -->
+<div class="promo-new">
+  <div class="ribbon">HOT DEAL!</div>
+  <div class="promo-content">
+    <span class="text-start">SPEND</span>
+    <span class="amount">$122+</span>
+    <span class="text-end">AND UNLOCK CLOTHING DISCOUNTS!</span>
+  </div>
+</div>
+
+<style>
+.promo-new {
+  position: relative;
+  background-color: var(--btn);
+  /* background: linear-gradient(120deg, #ffecd2, #ff4d6d); */
+  color: #fff;
+  font-family: 'Arial Black', sans-serif;
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.ribbon {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  background: #fff;
+  color: #ff4d6d;
+  font-weight: bold;
+  padding: 10px 20px;
+  transform: rotate(-15deg);
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.promo-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.text-start, .text-end {
+  font-size: 20px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.amount {
+  display: inline-block;
+  background: #ffffff;
+  color: #ff4d6d;
+  font-size: 41px;
+  font-weight: bold;
+  padding: 25px 30px;
+  border-radius: 50%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  transform: rotate(-5deg);
+}
+</style>
+
+        <div class="promo-grid mt-4">
+          <!-- Card 1 -->
+          <div
+            class="promo-card"
+            data-aos="zoom-in-right"
+            data-aos-duration="900"
+          >
+            <div class="card-img">
+              <img
+                src="https://i.pinimg.com/1200x/d6/7c/ef/d67cefb1edbb41eca6e55efed4fa1edc.jpg"
+                alt="Red Mini Dress"
+              />
+              <span class="badge">20% Off</span>
+              <i class="fa-regular fa-heart wishlist"></i>
+            </div>
+            <div class="mypro">
+              <h3>CLASSIS DRESS</h3>
+              <p class="price">
+                <span class="new-price">$28.00</span>
+                <span class="old-price">$40.00</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="promo-card"
+            data-aos="zoom-in-down"
+            data-aos-duration="900"
+          >
+            <div class="card-img">
+              <img
+                src="https://i.pinimg.com/736x/dc/47/b9/dc47b90e6d1f6648e5ba99295e8a608d.jpg"
+                alt="Maria Earring"
+              />
+              <span class="badge">30% Off</span>
+              <i class="fa-regular fa-heart wishlist"></i>
+            </div>
+            <div class="mypro">
+              <h3 class="pink">WHITE DRESS</h3>
+              <p class="price">
+                <span class="new-price">$28.00</span>
+                <span class="old-price">$40.00</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="promo-card"
+            data-aos="zoom-in-left"
+            data-aos-duration="900"
+          >
+            <div class="card-img">
+              <img
+                src="https://i.pinimg.com/736x/5b/a1/d3/5ba1d3e14cbedd01b53361d29406fceb.jpg"
+                alt="Pink Skirt"
+              />
+              <span class="badge">30% Off</span>
+              <i class="fa-regular fa-heart wishlist"></i>
+            </div>
+            <div class="mypro">
+              <h3>PINK DRESS</h3>
+              <p class="price">
+                <span class="new-price">$28.00</span>
+                <span class="old-price">$40.00</span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <a
+          class="btn btn-dark see-more"
+          data-bs-toggle="collapse"
+          href="#collapseExample"
+          role="button"
+          aria-expanded="false"
+          aria-controls="collapseExample"
+        >
+          SEE MORE
+        </a>
+      </div>
+  <div class="promo-grid mt-4">
+  <!-- Card 1 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/736x/a1/65/6e/a1656e2fb939552f26fe5aa23ea5aaac.jpg" alt="Pink Skirt" />
+        <span class="badge">30% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>PINK SKIRT</h3>
+        <p class="price">
+          <span class="new-price">$28.00</span>
+          <span class="old-price">$40.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/a7/f2/de/a7f2dee7e2d56d2810d7432793d51ddf.jpg" alt="Blue Dress" />
+        <span class="badge">20% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>BLUE DRESS</h3>
+        <p class="price">
+          <span class="new-price">$48.00</span>
+          <span class="old-price">$60.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/46/f5/b2/46f5b2162c1f6534dd8b9573f893fcf1.jpg" alt="White Shoes" />
+        <span class="badge">15% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>WHITE SHOES</h3>
+        <p class="price">
+          <span class="new-price">$55.00</span>
+          <span class="old-price">$65.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/f0/d6/a5/f0d6a531ab6f0623260f0d692873a0eb.jpg" alt="Leather Bag" />
+        <span class="badge">10% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>LEATHER BAG</h3>
+        <p class="price">
+          <span class="new-price">$72.00</span>
+          <span class="old-price">$80.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/736x/0a/78/3d/0a783d813f86ba872ad0a69c328d82ff.jpg" alt="Casual T-Shirt" />
+        <span class="badge">25% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>CASUAL T-SHIRT</h3>
+        <p class="price">
+          <span class="new-price">$18.00</span>
+          <span class="old-price">$24.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/35/12/50/351250bd2baf8e817ae26db970f62320.jpg" alt="Black Jacket" />
+        <span class="badge">35% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>BLACK JACKET</h3>
+        <p class="price">
+          <span class="new-price">$65.00</span>
+          <span class="old-price">$100.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 7 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/2d/53/08/2d530816a4d9942ca30b6ba8df4fcb64.jpg" alt="Green Hoodie" />
+        <span class="badge">18% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>GREEN HOODIE</h3>
+        <p class="price">
+          <span class="new-price">$41.00</span>
+          <span class="old-price">$50.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 8 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/4a/ea/99/4aea9922c28e52bca0bd50ce117d37b7.jpg" alt="Red Heels" />
+        <span class="badge">40% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>RED HEELS</h3>
+        <p class="price">
+          <span class="new-price">$36.00</span>
+          <span class="old-price">$60.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 9 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/736x/7e/2a/51/7e2a51e10993caccc0f12c78a80ad9c5.jpg" alt="Denim Jeans" />
+        <span class="badge">22% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>DENIM JEANS</h3>
+        <p class="price">
+          <span class="new-price">$39.00</span>
+          <span class="old-price">$50.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 10 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/1200x/ed/d7/6c/edd76c1aa404da71b18c849c5159bf51.jpg" alt="Summer Hat" />
+        <span class="badge">12% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>SUMMER HAT</h3>
+        <p class="price">
+          <span class="new-price">$22.00</span>
+          <span class="old-price">$25.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 11 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/736x/26/52/60/265260d87ad03b47c5a3a6d2772e6bf0.jpg" alt="Silver Watch" />
+        <span class="badge">28% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>SILVER WATCH</h3>
+        <p class="price">
+          <span class="new-price">$90.00</span>
+          <span class="old-price">$125.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 12 -->
+  <div class="collapse" id="collapseExample">
+    <div class="promo-card" data-aos="zoom-in-left" data-aos-duration="900">
+      <div class="card-img">
+        <img src="https://i.pinimg.com/736x/1c/79/c4/1c79c47386b21c955e5525b261a05420.jpg" alt="Brown Boots" />
+        <span class="badge">30% Off</span>
+        <i class="fa-regular fa-heart wishlist"></i>
+      </div>
+      <div class="mypro">
+        <h3>BROWN BOOTS</h3>
+        <p class="price">
+          <span class="new-price">$70.00</span>
+          <span class="old-price">$100.00</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </section>
+
+    <section
+      id="contact"
+      class="py-5"
+      style="background: linear-gradient(135deg, #fdfbfb, #ebedee)"
+    >
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5 text-dark">CONTACT US</h2>
+
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card shadow border-0 rounded-3 h-100">
+                  <div class="card-body text-center">
+                    <div class="fs-2">📍</div>
+                    <h5 class="fw-bold">Address</h5>
+                    <p class="mb-0 text-muted">Phnom Penh, Cambodia</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow border-0 rounded-3 h-100">
+                  <div class="card-body text-center">
+                    <div class="fs-2">☎️</div>
+                    <h5 class="fw-bold">Phone</h5>
+                    <p class="mb-0 text-muted">+855 12 345 678</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow border-0 rounded-3 h-100">
+                  <div class="card-body text-center">
+                    <div class="fs-2">✉️</div>
+                    <h5 class="fw-bold">Email</h5>
+                    <p class="mb-0 text-muted">info@yourdomain.com</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow border-0 rounded-3 h-100">
+                  <div class="card-body text-center">
+                    <div class="fs-2">⏰</div>
+                    <h5 class="fw-bold">Opening Hours</h5>
+                    <p class="mb-0 text-muted">Mon–Fri: 8AM–10PM</p>
+                    <p class="mb-0 text-muted">Sat–Sun: 9AM–11PM</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-6">
+            <div class="card shadow border-0 rounded-3">
+              <div class="card-body p-4">
+                <h5 class="fw-bold mb-3">Send us a Message</h5>
+                <form>
+                  <div class="mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Your Name"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="Your Email"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <textarea
+                      class="form-control"
+                      rows="5"
+                      placeholder="Your Message..."
+                      required
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-dark w-100">
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3 class="logo">
+            <img src="/assets/img/image copy 2.png" alt="" />Starie
+          </h3>
+          <p>
+            Discover trendy outfits and accessories at the best prices. Your
+            style, your confidence, your choice!
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-col">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 MyShop. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- FontAwesome (for icons) -->
+    <script
+      src="https://kit.fontawesome.com/yourkitid.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Swiper JS ✅ REQUIRED -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script>
+      const swiper = new Swiper(".mySwiper", {
+        slidesPerView: 4.5, // show 4.5 cards
+        spaceBetween: 20,
+        loop: true,
+        grabCursor: true,
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+        // Responsive breakpoints (optional)
+        breakpoints: {
+          0: { slidesPerView: 1.2, spaceBetween: 12 },
+          576: { slidesPerView: 2.2, spaceBetween: 14 },
+          768: { slidesPerView: 3.2, spaceBetween: 16 },
+          1200: { slidesPerView: 4.5, spaceBetween: 20 },
+        },
+      });
+    </script>
+  </body>
+</html>
